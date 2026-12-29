@@ -1,3 +1,5 @@
+package BehavioralPattern.StrategyPattern;
+
 interface PaymentStrategy {
     void pay(double amount);
 }
